@@ -1,0 +1,25 @@
+{
+  "name": "PaySplit \u2014 Paycheck Budgeter",
+  "short_name": "PerCheck",
+  "description": "Paycheck-to-paycheck budgeter with smart bill splitting, rollover, and offline support.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#070b14",
+  "theme_color": "#070b14",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
